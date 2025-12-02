@@ -29,7 +29,7 @@ async function bundleComponents() {
       platform: "node",
       format: "esm",
       jsx: "automatic",
-      external: [], // allow bundling node_modules
+      external: ["react", "react-dom", "react-dom/server"],
     });
 
     // Generate SSR wrapper
